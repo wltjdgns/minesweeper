@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지뢰찾기 - 찍기 없는 지뢰찾기, 친구와 같이</title>
+    <meta name="description" content="중간 광고 없이 즐기는 무료 지뢰찾기. 모든 판이 찍지 않고 추리만으로 풀려요. 네 가지 크기와 다섯 단계 난이도로 혼자 풀거나 친구와 같은 판으로 겨뤄 보세요.">
+    <link rel="canonical" href="https://jikeho.com/minesweeper/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jikeho.com/minesweeper/">
+    <meta property="og:title" content="지뢰찾기 - 찍기 없는 지뢰찾기, 친구와 같이">
+    <meta property="og:description" content="모든 판이 추리만으로 풀리는 지뢰찾기. 중간 광고 없이 혼자 풀거나 친구와 같은 판으로 겨뤄 보세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");})();</script>
+    <link rel="stylesheet" href="tokens.css?v=1">
+    <style>
+        html, body, #root { margin: 0; height: 100%; height: 100dvh; }
+    </style>
+</head>
+<body>
+    <div style="display:none;">
+        <h1>지뢰찾기 - 찍기 없는 무료 온라인 지뢰찾기</h1>
+        <p>중간 광고 없이 즐기는 지뢰찾기예요. 모든 판은 첫 칸이 넓게 열리고, 거기서부터 찍지 않고 추리만으로 끝까지 풀 수 있어요.</p>
+        <h2>주요 기능</h2>
+        <ul>
+            <li><strong>혼자:</strong> 9×9, 10×13, 12×18, 16×24 네 가지 크기와 아주 쉬움부터 아주 어려움까지 다섯 단계 난이도로 풀고 기록을 남겨요.</li>
+            <li><strong>같이:</strong> 방을 만들어 친구와 같은 판을 같은 칸에서 시작해 누가 먼저 다 여는지 겨뤄요. 방 안에서 채팅도 돼요.</li>
+            <li><strong>중간 광고 없음:</strong> 게임 중간에 광고가 끼어들지 않아요.</li>
+        </ul>
+        <h2>지뢰찾기 하는 법</h2>
+        <p>칸을 열면 나오는 숫자는 둘레 8칸에 숨은 지뢰 수예요. 숫자를 보고 지뢰가 아닌 칸을 모두 열면 끝나요. 지뢰라고 생각하는 칸에는 깃발을 꽂아 둘 수 있어요.</p>
+        <p>누르면 열기, 길게 누르면 깃발이에요. 아래 "열기 | 깃발" 버튼으로 바꿀 수도 있어요. 둘레 깃발 수가 숫자와 같을 때 숫자를 누르면 나머지 둘레 칸을 한 번에 열어요. PC에서는 왼쪽 클릭 열기, 오른쪽 클릭 깃발, 가운데 클릭으로 둘레 열기예요.</p>
+        <p>혼자 할 때 지뢰를 밟으면 판이 끝나요. 코인으로 보호막을 쓰면 한 번 이어서 할 수 있어요. 같이 할 때는 지뢰를 밟으면 10초 동안 쉬고 계속해요.</p>
+    </div>
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="ads.js?v=2"></script>
+    <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+    <script src="firebase.js?v=1"></script>
+    <script src="core/coin-rules.js?v=1"></script>
+    <script src="coins.js?v=1"></script>
+    <script src="hub.js?v=2" data-default-y="0.3"></script>
+    <script src="multiplayer.js?v=1"></script>
+    <script src="core/minesweeper.js?v=1"></script>
+    <script src="core/game-state.js?v=1"></script>
+    <script src="core/records.js?v=1"></script>
+    <script src="core/room-rules.js?v=1"></script>
+    <script type="text/babel" src="components/use-breakpoint.jsx?v=1"></script>
+    <script type="text/babel" src="components/mine-board.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-game.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-main.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-result.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-lobby.jsx?v=1"></script>
+    <script type="text/babel" src="app.jsx?v=1"></script>
+</body>
+</html>

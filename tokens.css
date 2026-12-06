@@ -1,0 +1,120 @@
+/* ==========================================================================
+   지뢰찾기 — Design Tokens
+   마른 풀밭 같은 올리브·세이지 판 + 모래색 열린 칸 + 붉은 깃발
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Palette ------------------------------------------------------------- */
+  --paper:         #F6F5EE;   /* 카드, 게임 바탕 */
+  --paper-warm:    #EAE8DC;   /* 화면 배경, 보조 버튼 */
+  --paper-dark:    #DAD7C6;
+  --hairline:      #C4C0AC;
+
+  --accent:        #546A1A;   /* 주 버튼, 선택된 탭 (위에 --paper 글자) */
+  --accent-deep:   #3E4F12;
+  --accent-bright: #9DB548;
+
+  --mark:          #2E3324;   /* 선택된 모드 버튼, 내 채팅 (위에 --paper 글자) */
+  --mark-light:    #C5D39A;   /* 진행 막대 */
+
+  --danger:        #B8352A;   /* 실수, 잠금, 오류 */
+  --coin:          #D29A2E;
+
+  --ink:           #22241C;
+  --ink-soft:      #474A3C;
+  --ink-mute:      #66695A;
+
+  --scrim:         #22241C;
+  --on-scrim:      #F6F5EE;
+
+  /* Board --------------------------------------------------------------- */
+  --tile:          #B6C08F;   /* 아직 안 연 칸 */
+  --tile-hi:       #D2DAB0;   /* 안 연 칸 위·왼쪽 밝은 테 */
+  --tile-lo:       #8A9662;   /* 안 연 칸 아래·오른쪽 그늘 */
+  --open:          #F3F1E6;   /* 연 칸 */
+  --grid:          #D3CFBB;   /* 연 칸 사이 선 */
+  --flag:          #A12814;
+  --mine:          #22241C;
+  --boom:          #EE8B74;   /* 밟은 지뢰 칸 바탕 */
+  --n1: #2457A6; --n2: #2E6E32; --n3: #B0341F; --n4: #4B2D8F;
+  --n5: #8A3B12; --n6: #0F6666; --n7: #22241C; --n8: #5D5F52;
+
+  /* Type ---------------------------------------------------------------- */
+  --font-display: "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-body:    "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-en:      "DM Serif Display", "Hahmlet", Georgia, serif;
+  --font-num:     "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-num-weight: 700;
+  --font-mono:    "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Radius -------------------------------------------------------------- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-full: 999px;
+
+  /* 게임 허브 목록(hub.js) — 이 게임 색을 가리키는 --hub-* 변수, 새 색은 두지 않는다 */
+  --hub-backdrop:    color-mix(in srgb, var(--scrim) 40%, transparent);
+  --hub-surface:     var(--paper);
+  --hub-surface-alt: var(--paper-warm);
+  --hub-text:        var(--ink);
+  --hub-text-mute:   var(--ink-mute);
+  --hub-line:        var(--hairline);
+  --hub-accent:      var(--accent);
+  --hub-accent-text: var(--paper);
+  --hub-button-bg:   var(--paper-warm);
+  --hub-button-text: var(--ink);
+  --hub-radius:      var(--r-md);
+  --hub-font:        var(--font-body);
+}
+
+/* 어두운 화면: 밤의 풀밭, 밝은 연두 강조 */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper:         #1C1F17;
+  --paper-warm:    #14160F;
+  --paper-dark:    #2C3024;
+  --hairline:      #444A37;
+
+  --accent:        #B5CC62;
+  --accent-deep:   #CFE08F;
+  --accent-bright: #DDEBA8;
+
+  --mark:          #C9D89A;
+  --mark-light:    #4A5A22;
+
+  --danger:        #FF8A73;
+  --coin:          #E3B04F;
+
+  --ink:           #ECEEDF;
+  --ink-soft:      #C9CCB6;
+  --ink-mute:      #A0A48E;
+
+  --scrim:         #090A07;
+  --on-scrim:      #ECEEDF;
+
+  --tile:          #4D5838;
+  --tile-hi:       #65734A;
+  --tile-lo:       #343C25;
+  --open:          #24281D;
+  --grid:          #353A2A;
+  --flag:          #FF8A60;
+  --mine:          #ECEEDF;
+  --boom:          #8E2F22;
+  --n1: #8DB8FF; --n2: #8FD67F; --n3: #FF9580; --n4: #CDB0FF;
+  --n5: #F2B36B; --n6: #6ED6D0; --n7: #ECEEDF; --n8: #B3B6A2;
+
+  --hub-backdrop:    color-mix(in srgb, var(--scrim) 60%, transparent);
+}
+
+/* Pretendard webfont */
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+}
