@@ -268,7 +268,7 @@ function LobbyScreen({ user, notice = '', onJoined, onBack }) {
   return (
     <ScreenPage>
       <div style={{ textAlign: 'center', marginBottom: 8 }}>
-        <h1 style={{ ...LB_title, fontSize: 26 }}>같이 하기</h1>
+        <h1 style={{ ...LB_title, fontSize: 26 }}>멀티플레이</h1>
         <p style={{ ...LB_note, marginTop: 6 }}>모두 같은 판, 같은 칸에서 시작해요. 먼저 다 열면 이겨요. 지뢰를 밟으면 10초 쉬어요.</p>
       </div>
       <LB_Error>{!prompt && error}</LB_Error>

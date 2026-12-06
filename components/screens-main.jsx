@@ -169,8 +169,8 @@ function MainScreen({ user, offline = false, onSolo, onMulti, onRecords, onLogin
         {!Coins.persistent() && <p style={MS_note}>로그인하면 코인이 남아요</p>}
       </div>
       {offline && <p style={{ ...MS_note, color: 'var(--danger)' }}>서버에 연결할 수 없어 혼자만 할 수 있어요.</p>}
-      <PrimaryButton onClick={onSolo}>혼자</PrimaryButton>
-      <PrimaryButton variant="secondary" onClick={multi} disabled={offline}>같이</PrimaryButton>
+      <PrimaryButton onClick={onSolo}>싱글플레이</PrimaryButton>
+      <PrimaryButton variant="secondary" onClick={multi} disabled={offline}>멀티플레이</PrimaryButton>
       <PrimaryButton variant="secondary" onClick={onRecords} disabled={offline}>기록</PrimaryButton>
 
       <div style={{ marginTop: 16, display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -247,7 +247,7 @@ const MS_LEVEL_NOTES = {
 function DifficultyScreen({ value, onChange, onStart, onBack }) {
   return (
     <ScreenPage>
-      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, color: 'var(--ink)', textAlign: 'center', margin: '0 0 4px' }}>혼자</h1>
+      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, color: 'var(--ink)', textAlign: 'center', margin: '0 0 4px' }}>싱글플레이</h1>
       <PuzzlePicker value={value} onChange={onChange} />
       <p data-level-note style={{ ...MS_note, marginTop: -2 }}>{MS_LEVEL_NOTES[value.level]}</p>
       <div style={{ marginTop: 4 }}><PrimaryButton onClick={onStart}>시작</PrimaryButton></div>
